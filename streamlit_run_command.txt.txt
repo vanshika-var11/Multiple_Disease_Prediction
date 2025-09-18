@@ -1,0 +1,32 @@
+streamlit run "C:/Users/vansh/OneDrive/Desktop/Multiple Disease Prediction System/Multiple Disease Pred"
+     
+
+
+pip install streamlit-option-menu
+
+
+
+
+import pickle
+import streamlit as st
+from streamlit_option_menu import option_menu
+
+
+diabetes_model = pickle.load(open('C:/Users/vansh/OneDrive/Desktop/Multiple Disease Prediction System/saved_files/diabetes_model.sav'))
+heart_disease_model = pickle.load(open('C:/Users/vansh/OneDrive/Desktop/Multiple Disease Prediction System/saved_files/heart_disease_model.sav'))
+parkisons_model = pickle.load(open('C:/Users/vansh/OneDrive/Desktop/Multiple Disease Prediction System/saved_files/parkinsons_model.sav'))
+    
+
+
+
+with st.sidebar:
+     selected = option_menu('Multiple Disease [rediction System',
+                            ['Diabetes Prediction','Heart Disease Prediction','Parkisons Prediction'],
+                            default_index = 0)
+
+
+
+
+
+
+
